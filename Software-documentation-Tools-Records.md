@@ -7,3 +7,6 @@ https://stepshot.net/21-software-documentation-tools-for-every-stage-of-project-
 
 18 Software Documentation Tools that Do The Hard Work For You [Recomments]
 https://www.process.st/software-documentation/
+
+Markup lowdown: 4 markup languages every team should know (Redhat)
+https://opensource.com/life/15/8/markup-lowdown
