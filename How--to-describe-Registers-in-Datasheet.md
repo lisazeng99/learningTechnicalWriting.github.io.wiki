@@ -1,4 +1,7 @@
 
+Organize this piece of information. 
+User:
+Their Goal:
 
 Information
 	Name
