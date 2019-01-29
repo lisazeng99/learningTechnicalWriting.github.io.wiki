@@ -1,5 +1,5 @@
 To a new doc team , how to have a suitable content solution fitting their company culture and developer environment.
-
+ 
 Background:
 Word-> Dita -> PDF/HTML
 
