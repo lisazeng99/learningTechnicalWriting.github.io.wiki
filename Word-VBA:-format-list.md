@@ -1,3 +1,5 @@
+Test list type:
+
 
 Sub testParagraph()
 '
@@ -26,6 +28,25 @@ With ActiveDocument.Range.Paragraphs.Last
 End With
 
 End Sub
+
+* apply your template to the defined test list style.
+Sub applyListTestStyle()
+'
+' applyListTestStyle 宏
+'
+
+Dim oPara As Word.Paragraph
+
+   For Each oPara In ActiveDocument.Paragraphs
+         If oPara.Range.ListFormat.ListType = wdListOutlineNumbering Then
+            oPara.Range.Select
+            oPara.Style = ActiveDocument.Styles("ul-1")
+         End If
+     Next
+
+
+End Sub
+
 
 refer:
 1. UI set list style
