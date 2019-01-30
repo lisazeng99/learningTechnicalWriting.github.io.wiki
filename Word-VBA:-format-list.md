@@ -1,5 +1,5 @@
 
-`Sub testParagraph()
+Sub testParagraph()
 '
 ' testParagraph 宏
 ' test which type the list is
@@ -25,7 +25,8 @@ With ActiveDocument.Range.Paragraphs.Last
   MsgBox "The last paragraph is formatted as:" & vbCr & StrMsg
 End With
 
-End Sub`
+End Sub
+
 refer:
 1. UI set list style
    [Using Alternating Styles](https://wordribbon.tips.net/T007117_Using_Alternating_Styles.html)
