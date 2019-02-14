@@ -8,9 +8,9 @@ Secondary: Editing
 Tertiary: Overseeing   
 
 ### Blogs:
-I’d Rather Be Writing
-The Content Wrangler 
-Scriptorium
+1. I’d Rather Be Writing  
+2. The Content Wrangler   
+3. Scriptorium   
 
 Two received five or more mentions: Every Page Is Page One and Grammar Girl.
 
