@@ -3,9 +3,9 @@
 ## My records:
 
 ### Most technical writer or communicator:
-Primary: Writing
-Secondary: Editing
-Tertiary: Overseeing
+Primary: Writing  
+Secondary: Editing  
+Tertiary: Overseeing   
 
 ### Blogs:
 I’d Rather Be Writing
